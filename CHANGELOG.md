@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.5.2 — 2026-11-30
+## 0.6.0 — 2026-11-30
+
+Minor because `accounts:purge` has a new exit code (`FAILURE` when a deletion throws).
 
 ### Fixed
 
